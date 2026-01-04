@@ -194,43 +194,10 @@ robocopy .\sketch-rnn-pytorch\batch_output\absolute_coords .\SketchMLP-master\ab
 python SketchMLP-master/recognize.py
 ```
 
----
-
-## 7. GitHub 上传建议（哪些可以不传）
-
-整体原则：**代码与文档建议提交；大体积数据/权重/批量输出建议忽略或用 Git LFS。**
-
-### 7.1 强烈建议不提交（或改用 Git LFS）
-
-- 数据集
-  - `SketchMLP-master/Data/`
-  - `sketch-rnn-pytorch/data/`
-- 模型权重与训练产物
-  - `SketchMLP-master/ckpts-huge/`
-  - `SketchMLP-master/pretrain/`（如包含 `QD414k.pkl` 等）
-  - `sketch-rnn-pytorch/checkpoints/`
-- 批量生成/可视化产物
-  - `sketch-rnn-pytorch/batch_output/`
-  - `sketch-rnn-pytorch/outputs/`, `sketch-rnn-pytorch/plots/`
-  - `sketch-rnn-pytorch/evaluation_results/`, `sketch-rnn-pytorch/interpolation_results/`, `sketch-rnn-pytorch/generated_npy_data/`
-
-### 7.2 可以提交的“轻量 demo”（推荐）
-
-- 每类少量样例（例如每类 1 个 `*.npy` + 1 张图）
-- 用于说明与自测的截图/曲线图（尺寸可控的前提下）
-
-### 7.3 关于 `sketch-rnn-pytorch/.git/`
-
-你的目录树中 `sketch-rnn-pytorch/` 内存在一个嵌套 `.git/`。若要把整合工程作为**一个** GitHub 仓库上传：
-
-- 通常应删除该嵌套 `.git/`（让它成为普通子目录），或
-- 将其作为 **git submodule** 引入（更适合保留其独立历史）
-
-否则容易出现提交历史混乱/子仓库不被追踪等问题。
 
 ---
 
-## 8. 参考
+## 7. 参考
 
 - Ha, D., & Eck, D. (2017). *A Neural Representation of Sketch Drawings*.
 - Kingma, D. P., & Welling, M. (2013). *Auto-Encoding Variational Bayes*.
