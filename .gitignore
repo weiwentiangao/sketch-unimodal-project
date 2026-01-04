@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+
+# ===== Recognition (SketchMLP-master) =====
+SketchMLP-master/Data/
+SketchMLP-master/ckpts-huge/
+SketchMLP-master/pretrain/
+SketchMLP-master/img/
+SketchMLP-master/__pycache__/
+
+# 生成评估数据：如果你只想提交少量样例，可以把下一行删掉
+# SketchMLP-master/absolute_coords/
+
+# ===== Generation (sketch-rnn-pytorch) =====
+sketch-rnn-pytorch/checkpoints/
+sketch-rnn-pytorch/batch_output/
+sketch-rnn-pytorch/outputs/
+sketch-rnn-pytorch/plots/
+sketch-rnn-pytorch/evaluation_results/
+sketch-rnn-pytorch/interpolation_results/
+sketch-rnn-pytorch/generated_npy_data/
+sketch-rnn-pytorch/__pycache__/
+
+# 如果 sketch-rnn-pytorch 内部带有嵌套仓库（不建议提交到整合仓库）
+sketch-rnn-pytorch/.git/
+
+# 生成训练数据：大概率也不提交
+# sketch-rnn-pytorch/data/
