@@ -1,4 +1,4 @@
-# 单模态大作业：自由手绘草图的识别与可控生成（整合版）
+# 机器学习课程大作业：自由手绘草图的识别与可控生成
 
 本仓库用于完成课程大作业 **Unimodal Task: Recognition and Generation of Freehand Sketches**。
 
